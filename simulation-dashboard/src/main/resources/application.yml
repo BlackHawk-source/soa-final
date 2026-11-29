@@ -1,0 +1,13 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: simulation-dashboard
+
+gateway:
+  url: http://localhost:8080
+
+logging:
+  level:
+    com.evgrid: INFO

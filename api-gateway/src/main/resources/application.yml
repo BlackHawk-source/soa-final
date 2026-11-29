@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+
+services:
+  station: http://localhost:8081
+  grid: http://localhost:8082
+  session: http://localhost:8083
+  user: http://localhost:8084
+
+logging:
+  level:
+    com.evgrid: INFO
